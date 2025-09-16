@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Mahi!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="birthday-title">🎉 Happy Birthday Mahi! 🎉</h1>
+        <p class="wish-text">May your day be filled with love, joy & magic! ✨</p>
+
+        <div class="slideshow">
+            <div class="slides" id="slides">
+                <!-- Uploaded images will appear here -->
+            </div>
+            <!DOCTYPE html>
+            <html lang="en">
+
+            <head>
+                <meta charset="UTF-8">
+                <style>
+                    /* AI effect: glowing border and slight shadow for images */
+                    
+                    .slides img {
+                        transition: transform 0.6s cubic-bezier(.68, -0.55, .27, 1.55), box-shadow 0.3s;
+                        box-shadow: 0 0 20px 5px #ffb6c1, 0 2px 8px rgba(0, 0, 0, 0.2);
+                        border: 3px solid #ff69b4;
+                        border-radius: 16px;
+                        background: linear-gradient(135deg, #ffe4e1 0%, #fff 100%);
+                    }
+                    
+                    .slides img.rotating {
+                        animation: rotateMove 2s infinite linear;
+                    }
+                    
+                    @keyframes rotateMove {
+                        0% {
+                            transform: rotate(0deg) translateX(0px);
+                        }
+                        50% {
+                            transform: rotate(180deg) translateX(30px);
+                        }
+                        100% {
+                            transform: rotate(360deg) translateX(0px);
+                        }
+                    }
+                </style>
+                <script>
+                    // Add AI effect: rotate and move image on click
+                    document.addEventListener('DOMContentLoaded', function() {
+                        const slides = document.getElementById('slides');
+                        slides.addEventListener('click', function(e) {
+                            if (e.target.tagName === 'IMG') {
+                                e.target.classList.toggle('rotating');
+                            }
+                        });
+
+                        // Optional: handle image upload and show in slideshow
+                        const imageUpload = document.getElementById('imageUpload');
+                        if (imageUpload) {
+                            imageUpload.addEventListener('change', function() {
+                                Array.from(this.files).forEach(file => {
+                                    const reader = new FileReader();
+                                    reader.onload = function(e) {
+                                        const img = document.createElement('img');
+                                        img.src = e.target.result;
+                                        img.style.width = '200px';
+                                        img.style.margin = '10px';
+                                        slides.appendChild(img);
+                                    };
+                                    reader.readAsDataURL(file);
+                                });
+                            });
+                        }
+                    });
+                </script>
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Happy Birthday Mahi!</title>
+                <link rel="stylesheet" href="style.css">
+            </head>
+
+            <body>
+                <div class="container">
+                    <h1 class="birthday-title">🎉 Happy Birthday Mahi! 🎉</h1>
+
+                    <!-- Birthday wishes container -->
+                    <div class="wishes-container" id="wishesContainer">
+                        <p class="wish-text">May your day be filled with love, joy & magic! ✨</p>
+                        <p class="wish-text">Wishing you endless happiness and surprises! 🎁</p>
+                        <p class="wish-text">You deserve the best birthday ever! 🥳</p>
+                        <p class="wish-text">Stay amazing and shine forever! 🌟</p>
+                    </div>
+
+                    <div class="slideshow">
+                        <div class="slides" id="slides"></div>
+                    </div>
+                </div>
+
+                <canvas id="particleCanvas"></canvas>
+                <canvas id="confettiCanvas"></canvas>
+
+                <script src="script.js"></script>
+            </body>
+
+            </html>
+
+        </div>
+
+        <input type="file" id="imageUpload" multiple accept="image/*">
+    </div>
+
+    <canvas id="particleCanvas"></canvas>
+    <canvas id="confettiCanvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+<div class="birthday-wishes">
+    <h2>Birthday Wishes for Mahi</h2>
+    <ul>
+        <li>Wishing you a year filled with happiness and success!</li>
+        <li>May all your dreams come true. Happy Birthday!</li>
+        <li>Stay blessed and keep smiling always!</li>
+        <li>Hope your special day brings you all that your heart desires!</li>
+        <li>Have a fantastic birthday celebration, Mahi!</li>
+    </ul>
+</div>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Mahi!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="birthday-title">🎉 Happy Birthday Mahi! 🎉</h1>
+        <p class="wish-text">May your day be filled with love, joy & magic! ✨</p>
+
+        <div class="slideshow">
+            <div class="slides" id="slides"></div>
+        </div>
+    </div>
+
+    <canvas id="particleCanvas"></canvas>
+    <canvas id="confettiCanvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
